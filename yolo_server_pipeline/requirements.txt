@@ -1,0 +1,5 @@
+ultralytics
+pillow
+opencv-python
+fastapi
+python-multipart

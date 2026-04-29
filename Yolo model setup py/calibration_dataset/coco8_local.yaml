@@ -1,0 +1,5 @@
+path: C:/Users/Chaitany Kakde.DESKTOP-IRCBJUJ/AndroidStudioProjects/OralVis/Yolo model setup py/calibration_dataset
+train: images/train
+val: images/val
+names:
+  0: object
